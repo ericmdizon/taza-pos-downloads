@@ -2,7 +2,15 @@
 
 These are the installers and guides for setting up TAZA Food Mart's tills, menu board TVs and label printer. You don't need a GitHub account to download them.
 
-**Where to get the files:** click **Releases** on the right of this page (or go to the `Releases` link below the green Code button), open the newest release, and click a file under **Assets** to download it.
+**How to download a file:** click its link below, then click the **Download** button (the arrow pointing down, top right of the file). The register till installer is on the **Releases** page (right side of this page, under *Releases*): open the newest release and click the zip under **Assets**.
+
+| File | What it is |
+| --- | --- |
+| [AFS-MenuBoard-win-x64-0.9.3.zip](menu-board/AFS-MenuBoard-win-x64-0.9.3.zip) | Menu Board app for the PCs behind the TVs |
+| [TAZA-register-setup-guide.pdf](guides/TAZA-register-setup-guide.pdf) | Setting up a register till, with pictures |
+| [TAZA-register-hardware-guide.pdf](guides/TAZA-register-hardware-guide.pdf) | Scale, printer, drawer, scanner, card terminal: set up and fix |
+| [TAZA-Menu-Board-Setup-Guide.pdf](guides/TAZA-Menu-Board-Setup-Guide.pdf) | Setting up the menu board TVs |
+| afs-register-win-x64 zip (on **Releases**) | Register till installer |
 
 ## What to download
 
